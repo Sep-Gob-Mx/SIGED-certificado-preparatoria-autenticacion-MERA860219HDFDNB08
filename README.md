@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MERA860219HDFDNB08
+MERA860219HDFDNB08
